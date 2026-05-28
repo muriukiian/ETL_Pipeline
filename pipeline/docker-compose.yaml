@@ -1,5 +1,4 @@
 services:
-
   postgresdb:
     image: postgres:18
     container_name: postgresdb
